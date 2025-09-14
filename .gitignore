@@ -1,0 +1,44 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Node.js / React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.cache/
+frontend/coverage/
+
+# Python / FastAPI backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+backend/.venv/
+backend/env/
+backend/venv/
+*.egg-info/
+*.egg
+
+# ML / large data files
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.ckpt
+*.weights
+*.onnx
+data/
+
+# Databases
+*.sqlite3
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.iml
